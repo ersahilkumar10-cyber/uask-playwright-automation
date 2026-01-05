@@ -1,0 +1,36 @@
+{
+  "baseUrl": "https://ask.u.ae/en/uask",
+  "selectors": {
+    "chatWidget": "role=textbox[name='Please ask me a question']",
+    "sendButton": "role=button[name='Send Message']",
+    "chatResponse": "markdown",
+    "disclaimerAcceptButton": "role=button[name='Accept and continue']",
+    "loaderIcon": "role=img[name='loader']",
+    "messageIcon": "#msg-1 > .svg-icon > svg",
+    "copyButton": "role=button[name='Copy']",
+    "likeButton": "role=button[name='Like']",
+    "dislikeButton": "role=button[name='Dislike']",
+    "translateButton": "role=button[name='Translate']",
+    "languageSwitchArabic": ".notification-cirle",
+    "languageDropdown": "[role='combobox']",
+    "languageIndicatorAR": "[data-language='ar']"
+  },
+  "placeholders": {
+    "chatInput": "Please ask me a question",
+    "chatInputAR": "من فضلك، اطرح سؤالك"
+  },
+  "prompts": [
+    {
+      "language": "EN",
+      "prompt": "How can I renew my Emirates ID?",
+      "expected": "You can renew your Emirates ID through the ICP website or app.",
+      "expectedResponse": "Good Evening\n\nTo renew your Emirates ID, you can follow these steps:\n\nSubmit the Application: You can submit your renewal application through various channels, including service centers and online platforms like the ICP Smart Services Website or the ICP Smart App.\n\nReview and Adjust Application: Once the application form is submitted, review it and make necessary adjustments if required.\n\nAttach Required Documents: Ensure that all required documents, such as your passport and personal photo, are attached. If data retrieval fails, you may need to attach additional documents proving kinship to a UAE citizen.\n\nPay Required Fees: Pay the fees associated with the renewal, which vary depending on the validity period and service type. For instance, the renewal fee for a citizen's ID card with a validity of 5 years is AED 100, and the urgent service fee is AED 150.\n\nComplete Fingerprint and Signature Process: If required, complete the fingerprint capture and signature process at service centers.\n\nDelivery: The new Identity Card will be delivered through an authorized courier for standard services or collected from the Authority's centers for urgent services.\n\nPlease note that a late fee of AED 20 per day is charged after one month from the expiry date, up to a maximum of AED 1,000.\n\nFor more details, you can visit the Identity Card Renewal Service page or contact the support center at 600522222.\n\nLearn more\n\npdf_6.pdf\nIdentity Card Renewal\nInteractive services\nWhat documents are required for renewing an Emirates ID?\nWhat are the fees associated with the renewal of an Emirates ID?\nWhere can I submit an application for Emirates ID renewal?"
+    },
+    {
+      "language": "AR",
+      "prompt": "كيف أجدد بطاقة الهوية الإماراتية؟",
+      "expected": "يمكنك تجديد بطاقة الهوية الإماراتية عبر موقع الهيئة الاتحادية للهوية والجنسية أو تطبيقها.",
+      "expectedResponse": " مرحباً، طاب يومك.. كيف يمكنني مساعدتك؟ "
+    }
+  ]
+}

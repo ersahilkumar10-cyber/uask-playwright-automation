@@ -1,0 +1,25 @@
+{
+  "name": "uask-playwright-automation",
+  "version": "1.0.0",
+  "description": "Automated end-to-end testing for UAE Government's **U-Ask** generative AI chatbot.",
+  "main": "playwright.config.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:capture": "playwright test tests/capture-validate-response.specs.js --headed",
+    "test:ui": "playwright test tests/uask_chatbot.spec.js --headed",
+    "test:security": "playwright test tests/uask_chatbot_security.spec.js --headed",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  }
+}
